@@ -1,0 +1,1 @@
+export const LOGO_URL = 'https://mir-s3-cdn-cf.behance.net/projects/404/ef0b15233377435.Y3JvcCwxMDIyLDgwMCwxODcsMA.png'
